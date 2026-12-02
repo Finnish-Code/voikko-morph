@@ -1,0 +1,17 @@
+[workspace]
+members = ["crates/voikko-morph", "crates/voikko-morph-client"]
+resolver = "2"
+
+[workspace.package]
+version = "0.3.0"
+edition = "2021"
+repository = "https://github.com/Finnish-Code/voikko-morph"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+voikko-morph-client = { path = "crates/voikko-morph-client", version = "0.3.0" }
+
+[profile.release]
+opt-level = 3
+debug = false

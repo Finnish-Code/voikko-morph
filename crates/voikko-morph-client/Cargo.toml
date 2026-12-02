@@ -1,0 +1,17 @@
+[package]
+name = "voikko-morph-client"
+version.workspace = true
+edition.workspace = true
+repository.workspace = true
+publish = false
+# MIT: this crate only starts the separate voikko-morph program and talks to it over stdio. It
+# never links libvoikko and never depends on the voikko-morph crate.
+license = "MIT"
+description = "Client for voikko-morph: Finnish morphological analysis over a line-based JSON stdio protocol"
+readme = "../../README.md"
+keywords = ["finnish", "morphology", "voikko", "lemmatization"]
+categories = ["text-processing"]
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true

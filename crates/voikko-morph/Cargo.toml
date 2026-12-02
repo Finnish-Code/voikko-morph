@@ -1,0 +1,19 @@
+[package]
+name = "voikko-morph"
+version.workspace = true
+edition.workspace = true
+repository.workspace = true
+publish = false
+# The Finnish dictionary data (voikko-fi) is GPL 2 or later only, so the program that loads it is
+# GPL-2.0-or-later. Clients talk to it over the protocol only.
+license = "GPL-2.0-or-later"
+description = "Finnish morphological analysis with libvoikko over a line-based JSON stdio protocol, voikko-morph/1"
+readme = "../../README.md"
+
+[[bin]]
+name = "voikko-morph"
+path = "src/main.rs"
+
+[dependencies]
+serde_json.workspace = true
+voikko-morph-client.workspace = true
